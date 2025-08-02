@@ -1,0 +1,7 @@
+*.md filter=git-crypt diff=git-crypt
+*.txt filter=git-crypt diff=git-crypt
+*.json filter=git-crypt diff=git-crypt
+.obsidian/** filter=git-crypt diff=git-crypt
+!.gitignore
+!.gitattributes
+!README.md
